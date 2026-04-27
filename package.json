@@ -1,0 +1,27 @@
+{
+  "name": "vless-generator-bot",
+  "version": "1.0.0",
+  "description": "VLESS Link Generator Bot for Telegram",
+  "main": "bot.js",
+  "type": "module",
+  "scripts": {
+    "start": "node bot.js",
+    "dev": "nodemon bot.js"
+  },
+  "keywords": [
+    "telegram",
+    "bot",
+    "vless",
+    "proxy"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "node-telegram-bot-api": "^0.63.0",
+    "axios": "^1.7.7",
+    "geoip-lite": "^1.4.7"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.4"
+  }
+}
